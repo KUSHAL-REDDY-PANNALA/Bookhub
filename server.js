@@ -591,4 +591,4 @@ app.get("*", (req, res) => {
 });
 
 // Startup
-app.listen(PORT, () => console.log(`BookHub running at http://localhost:${PORT}`));
+app.listen(PORT, "0.0.0.0", () => console.log(`BookHub running on port ${PORT}`));
